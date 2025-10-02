@@ -1,7 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertSearchSchema } from "@shared/schema";
+import { insertSearchSchema } from "../shared/schema.ts";
 import { GoogleMapsScraper } from "./services/scraper";
 import { WebsiteAnalyzer } from "./services/website-analyzer";
 

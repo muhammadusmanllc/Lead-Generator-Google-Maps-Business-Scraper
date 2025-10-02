@@ -3,7 +3,8 @@ import fs from "fs";
 import path from "path";
 import { createServer as createViteServer, createLogger } from "vite";
 import { type Server } from "http";
-import viteConfig from "../vite.config";
+import viteConfig from '../vite.config.ts';
+// This is the correct path: go up one level (from 'server') to the project root.
 import { nanoid } from "nanoid";
 
 const viteLogger = createLogger();
